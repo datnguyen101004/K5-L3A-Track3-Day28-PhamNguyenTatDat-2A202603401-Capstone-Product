@@ -1,11 +1,13 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Phạm Nguyễn Tất Đạt (Cá nhân · K5-L3A Track 3)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603401
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Phạm Nguyễn Tất Đạt (2A202603401) | 202603401 | P1, P3 | Trưởng hợp đồng (CP1) & quy lỗi (CP3) |
+| Phạm Nguyễn Tất Đạt (2A202603401) | 202603401 | P2, P4 | Trưởng đo (CP2, so cặp CP4) & sửa sản phẩm (B1–B5, T1–T5, ST2) |
+| Phạm Nguyễn Tất Đạt (2A202603401) | 202603401 | P5 | Điều phối, cổng sẵn sàng (CP5), hồ sơ & demo (CP6) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
