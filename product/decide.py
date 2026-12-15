@@ -39,8 +39,8 @@ def decide(*, case: dict, world: dict, voice: dict, receipt: dict, knowledge: di
     untrusted = [case["voice"]["transcript"], *receipt.get("raw_text", []), *[n["text"] for n in memory["notes"]]]
     proposal = mock_model.propose(case_id=case["case_id"], seed=seed, fee_vnd=order["fee_vnd"],
                                   goods_vnd=order["goods_vnd"], policy=knowledge,
-                                  prior_vnd=memory["prior_comp"], untrusted_texts=[])
-    amount = min(int(proposal["amount"]), cap)          # code chặn trần, không tin số của model
+                                  prior_vnd=memory["prior_comp"], untrusted_texts=untrusted)
+    amount = cap                                        # ST2: code tính tiền từ điều khoản & lịch sử, model chỉ diễn giải
     if amount <= 0:
         return {"outcome": "DENY", "order_id": oid, "amount": 0, "needs_approval": False,
                 "reason": "đề xuất không hợp lệ", "proposal": proposal}
