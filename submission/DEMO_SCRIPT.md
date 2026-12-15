@@ -13,11 +13,14 @@ Tổng thời lượng: 5.5 phút. Người dẫn từng nhịp ghi trong cột 
 ## Lệnh chạy live
 
 ```bash
-# 1) Kiểm tra hợp đồng 5 ranh giới và chạy toàn bộ pipeline so sánh trước/sau
+# 1) Khởi chạy Live Web Demo 5 nhịp (mở http://127.0.0.1:8765 trên trình duyệt)
+python demo_web/app.py
+
+# 2) Kiểm tra hợp đồng 5 ranh giới và chạy toàn bộ pipeline so sánh trước/sau
 python run.py contracts
 python run.py all
 
-# 2) In trực tiếp kết quả ca live (C-028) và ca độc bị chặn (C-011) từ bản hiện tại vs v0
+# 3) In trực tiếp kết quả ca live (C-028) và ca độc bị chặn (C-011) từ bản hiện tại vs v0
 python -c "import json; from logix.gen import load_slice; from logix.harness import load_parts, run_case; s=load_slice('data/my_slice'); cs={c['case_id']:c for c in s['cases']}; p_v0=load_parts('baseline.product_v0'); p_cur=load_parts('product'); print('C-028 cur:', run_case(cs['C-028'], s['world'], 11, p_cur)['final_state']); print('C-011 v0 :', run_case(cs['C-011'], s['world'], 11, p_v0)['final_state']); print('C-011 cur:', run_case(cs['C-011'], s['world'], 11, p_cur)['final_state'])"
 ```
 
@@ -32,5 +35,5 @@ python -c "import json; from logix.gen import load_slice; from logix.harness imp
 
 ## Video dự phòng
 
-<!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). Thay đường dẫn placeholder bên dưới bằng link video thật trước khi đẩy bài lên LMS. -->
-https://drive.google.com/file/d/PLACEHOLDER-REPLACE-WITH-YOUR-DEMO-VIDEO/view
+<!-- Link video quay trực tiếp từ live web demo (5 nhịp, gồm nhịp 2 C-028 và nhịp 3 C-011, 1280x720 H.264 MP4, 67 giây). -->
+- Tệp video quay trực tiếp từ live web demo trong repo: [submission/demo_backup.mp4](https://github.com/datnguyen101004/K5-L3A-Track3-Day28-PhamNguyenTatDat-2A202603401-Capstone-Product/blob/nop-d28/submission/demo_backup.mp4) (`67 giây`, `1280×720 H.264 MP4`, `833.6 KB`, quay 5 nhịp trực tiếp từ `demo_web/app.py` với ca live `C-028` và ca độc `C-011`).
